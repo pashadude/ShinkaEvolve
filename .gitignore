@@ -198,3 +198,7 @@ cython_debug/
 
 # Local browser automation state
 .playwright-cli/
+
+# Local agent workspaces
+.superpowers/
+.worktrees/
